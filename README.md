@@ -1,6 +1,6 @@
 # A History-Based Page Migration Control Mechanism for Tiered Memory Systems
 
-This repository contains the Linux kernel implementation : **"A History-Based Page Migration Control Mechanism for Tiered Memory Systems"**.
+This repository contains the Linux kernel implementation for: **"A History-Based Page Migration Control Mechanism for Tiered Memory Systems"**.
 
 It addresses **memory thrashing** and severe system overheads in CXL-based tiered memory environments under high memory pressure.
 
@@ -46,5 +46,3 @@ This project introduces an **adaptive repromotion control mechanism** integrated
 - **CPU:** Dual-socket Intel Xeon Silver 4310 (Node 1 CPUs disabled to emulate a CPU-less CXL node)
 - **Memory:** 16GB DDR4-2666 (Node 0, Fast Tier) + 16GB DDR4-2666 (Node 1, Slow Tier)
 - **Benchmarks & Tools:** `Redis`, `YCSB`, `stress-ng`, `Intel MLC`
-
----
